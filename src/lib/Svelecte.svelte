@@ -560,7 +560,7 @@
       }, []);
       // de-select those, that cannot be selected anymore
       // if (!optionResolver) {
-        selectedOptions.forEach(opt => !newSelectedKeys.includes(opt[currentValueField]) && deselectOption(opt));
+        [...selectedOptions].forEach(opt => !newSelectedKeys.includes(opt[currentValueField]) && deselectOption(opt));
       // }
 
       // let success = arrValue.filter(o => o.$created !== true).length !== _selection.filter(o => o.$created !== false);
